@@ -1,0 +1,143 @@
+{
+  "stream": "latest",
+  "entities": [
+    {
+      "timestamp": "2026-02-07T14:48:50.837486Z",
+      "custom_field": {
+        "type": "json",
+        "name": "meraki_networks",
+        "label": "Meraki Networks",
+        "description": "JSON array of Meraki network objects with metadata (id, template_id, name, physical_address, latitude, longitude, tags)",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "dcim.site"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-07T14:48:50.837670Z",
+      "custom_field": {
+        "type": "json",
+        "name": "meraki_radius_config",
+        "label": "Meraki RADIUS Data",
+        "description": "JSON object containing RADIUS configuration data for the wireless LAN",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "wireless.wirelesslan"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-07T14:48:50.837751Z",
+      "custom_field": {
+        "type": "text",
+        "name": "meraki_stack_id",
+        "label": "Meraki Stack ID",
+        "description": "Unique Meraki switch stack identifier for stack member devices",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "dcim.device"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-07T14:48:50.837792Z",
+      "custom_field": {
+        "type": "text",
+        "name": "meraki_stack_name",
+        "label": "Meraki Stack Name",
+        "description": "Meraki switch stack name for stack member devices",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "dcim.device"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-07T14:48:50.837976Z",
+      "custom_field": {
+        "type": "text",
+        "name": "meraki_serial",
+        "label": "Meraki Serial Number",
+        "description": "Unique serial number identifier for Cisco Meraki devices and interfaces",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "dcim.device",
+          "dcim.interface"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-07T14:48:50.838508Z",
+      "custom_field": {
+        "type": "text",
+        "name": "meraki_port_id",
+        "label": "Meraki Port ID",
+        "description": "Port identifier used in Meraki Dashboard API calls (portId for switches, port number for MX physical ports, VLAN ID for MX VLAN interfaces)",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "dcim.interface"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-07T14:48:50.838578Z",
+      "custom_field": {
+        "type": "text",
+        "name": "meraki_template_id",
+        "label": "Meraki Template ID",
+        "description": "Unique Meraki configuration template identifier (devices inherit from parent site)",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "dcim.device"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-07T14:48:50.838659Z",
+      "custom_field": {
+        "type": "json",
+        "name": "meraki_template_metadata",
+        "label": "Meraki Template Metadata",
+        "description": "Complete Meraki template API response (includes all fields from API)",
+        "required": false,
+        "ui_editable": "no",
+        "object_types": [
+          "dcim.sitegroup"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-02-07T14:48:50.838714Z",
+      "manufacturer": {
+        "name": "Cisco",
+        "tags": [
+          {
+            "name": "cisco"
+          },
+          {
+            "name": "discovered"
+          },
+          {
+            "name": "meraki"
+          }
+        ]
+      }
+    }
+  ],
+  "id": "b77976be-1af9-4c9f-81c1-fa72ff965b5f",
+  "producer_app_name": "meraki_agent_1/nbl-cisco-meraki",
+  "sdk_name": "diode-sdk-python-dry-run",
+  "sdk_version": "1.9.0",
+  "metadata": {
+    "policy_name": "cisco_meraki_worker",
+    "worker_backend": "nbl-cisco-meraki"
+  }
+}
